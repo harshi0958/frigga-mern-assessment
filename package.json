@@ -1,0 +1,12 @@
+{
+  "name": "frigga-mern-assessment",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "test:backend": "npm --prefix server run test",
+    "test:frontend": "npm --prefix client run test",
+    "lint": "npm --prefix server run lint && npm --prefix client run lint",
+    "build": "npm run build --prefix client",
+    "verify": "npm run test:backend && npm run test:frontend && npm run lint && npm run build"
+  }
+}
